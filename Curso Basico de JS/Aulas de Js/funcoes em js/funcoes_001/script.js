@@ -11,4 +11,4 @@ function speedup(velocity,acceleration){     /* o velocity e acceleration sao pa
     console.log('nova velocidade ' + newVelocity)
 }
 
-speedup(100,200)
+speedup(400,200)
