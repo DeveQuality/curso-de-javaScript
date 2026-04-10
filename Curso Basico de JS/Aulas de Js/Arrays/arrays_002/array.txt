@@ -1,0 +1,7 @@
+                                Funcoes em Arrays no JavasCript
+
+PUSH - o push faz um acrescimento de um item a uma lista.
+POP - o pop faz o inverso do push tirando o ultimo elemento de uma lista. 
+SHIFT - o shift remove o primeiro elemento da lista.
+UNSHIFT - o unshift acrescenta um item na primeira posicao da lista.
+indexOf - o indexOf retorna a posicao de um elemento dentro de uma lista 

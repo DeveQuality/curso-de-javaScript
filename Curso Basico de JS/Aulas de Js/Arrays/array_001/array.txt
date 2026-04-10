@@ -1,0 +1,8 @@
+1.Oque se trata um array?
+r: se trata de uma estrutura de dados que capaz de armazenar e organizar outros dados.
+
+2.Dados sao organizados em forma de lista e cada valor fica numa determinada posicao.
+
+3.pode armazenar iternamente qualquer outro tipo (number , string,boolean,etc)
+
+4.O new array pode ser mais perfeito para usar para textos

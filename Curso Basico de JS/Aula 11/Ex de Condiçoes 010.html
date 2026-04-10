@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DETRAM</title>
+    <style>
+        body{
+            background-color: rgb(207, 112, 101);            
+        }
+        h1{
+            margin-top: 70px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            text-shadow: 2px 2px 2px white;
+        }
+        div#res{
+            height: 200px;
+            background-color: rgb(58, 44, 54);
+            color: white;
+            border-radius: 20px;
+            padding: 10px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+        }
+        p{
+            font-size: 1.2em;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+        }
+        input{
+            padding: 8px;
+            color: white;
+            border-radius: 5px;
+            background-color: rgb(58, 44, 54);
+        }
+    </style>
+</head>
+<body>
+    <h1>Sistema de multas</h1>
+    <p>Velocidade do Carro <input type="number" name="txtvel" id="txtvel">km/h </p>    <!--quadrado/janela-->
+    <p><input type="button" value = "Verificar"  onclick = " calcular() ">    </p> 
+    
+    <div id="res"></div>
+    
+    <script>
+        
+        function calcular() {
+            var txtv = window.document.getElementById('txtvel')
+            var res = window.document.getElementById('res')
+            var vel = Number(txtv.value)
+            res.innerHTML = `<p> Sua velocidade actual é de ${vel} <strong>km/h</strong> </p>`
+            if (vel > 60) {
+                res.innerHTML += `Quem te mandou andar rápido! Tome <strong> Multa! </strong>`
+
+            }else{
+                res.innerHTML +=  `<p> Dirija sempre com segurança... </p>`
+            }
+        }
+
+    </script>
+    
+</body>
+</html>
